@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="184.501" height="120" viewBox="0 0 184.501 120">
+    <defs>
+        <filter id="Rectangle_409" width="106.612" height="55.538" x="77.889" y="10.462" filterUnits="userSpaceOnUse">
+            <feOffset dy="3"/>
+            <feGaussianBlur result="blur" stdDeviation="3"/>
+            <feFlood flood-opacity=".059"/>
+            <feComposite in2="blur" operator="in"/>
+            <feComposite in="SourceGraphic"/>
+        </filter>
+        <filter id="Rectangle_409-2" width="95.889" height="53.305" x="0" y="47" filterUnits="userSpaceOnUse">
+            <feOffset dy="3"/>
+            <feGaussianBlur result="blur-2" stdDeviation="3"/>
+            <feFlood flood-opacity=".063"/>
+            <feComposite in2="blur-2" operator="in"/>
+            <feComposite in="SourceGraphic"/>
+        </filter>
+        <filter id="Rectangle_409-3" width="78.165" height="36.11" x="84.444" y="76.305" filterUnits="userSpaceOnUse">
+            <feOffset dy="3"/>
+            <feGaussianBlur result="blur-3" stdDeviation="3"/>
+            <feFlood flood-opacity=".059"/>
+            <feComposite in2="blur-3" operator="in"/>
+            <feComposite in="SourceGraphic"/>
+        </filter>
+        <style>
+            .cls-2{fill:#f5f5f5}.cls-3{fill:#dedede}
+        </style>
+    </defs>
+    <g id="Group_1751" transform="translate(-94.056 -161)">
+        <circle id="Ellipse_75" cx="60" cy="60" r="60" fill="#d1d1d1" transform="translate(128 161)"/>
+        <g id="Group_1747" transform="rotate(8 39.778 263.254)">
+            <g filter="url(#Rectangle_409)" transform="rotate(-8.1 1137.797 -485.157)">
+                <rect id="Rectangle_409-4" width="85.851" height="25.842" class="cls-2" rx="5.31" transform="rotate(8 -72.45 655.264)"/>
+            </g>
+            <circle id="Ellipse_76" cx="8.552" cy="8.552" r="8.552" class="cls-3" transform="rotate(-77.083 198.78 -21.045)"/>
+            <g id="Group_1748" transform="translate(197.623 165.912)">
+                <path id="Path_2874" d="M267.416 168.8h-49.667a1.6 1.6 0 0 1-1.594-1.594 1.594 1.594 0 0 1 1.594-1.594h49.667a1.594 1.594 0 0 1 1.594 1.594 1.594 1.594 0 0 1-1.594 1.594z" class="cls-3" transform="translate(-216.155 -165.608)"/>
+                <path id="Path_2875" d="M241.786 182.329h-24.037a1.6 1.6 0 0 1-1.594-1.594 1.594 1.594 0 0 1 1.594-1.594h24.036a1.594 1.594 0 0 1 1.594 1.594 1.594 1.594 0 0 1-1.593 1.594z" class="cls-3" transform="translate(-216.155 -171.769)"/>
+            </g>
+        </g>
+        <g id="Group_1749" transform="rotate(-10.02 1346.407 -474.268)">
+            <g filter="url(#Rectangle_409-2)" transform="matrix(.98 .17 -.17 .98 2.6 -66.6)">
+                <rect id="Rectangle_409-5" width="75.105" height="22.607" class="cls-2" rx="5.31" transform="matrix(.98 -.17 .17 .98 9 66.04)"/>
+            </g>
+            <circle id="Ellipse_76-2" cx="7.482" cy="7.482" r="7.482" class="cls-3" transform="rotate(-77.083 12.178 6.412)"/>
+            <g id="Group_1748-2" transform="translate(23.123 6.79)">
+                <path id="Path_2874-2" d="M44.845 2.789H1.395A1.4 1.4 0 0 1 0 1.395 1.4 1.4 0 0 1 1.395 0h43.45a1.394 1.394 0 0 1 1.395 1.395 1.4 1.4 0 0 1-1.395 1.394z" class="cls-3"/>
+                <path id="Path_2875-2" d="M22.422 2.789H1.395A1.4 1.4 0 0 1 0 1.395 1.4 1.4 0 0 1 1.395 0h21.027a1.394 1.394 0 0 1 1.395 1.395 1.4 1.4 0 0 1-1.395 1.394z" class="cls-3" transform="translate(0 6.448)"/>
+            </g>
+        </g>
+        <g id="Group_1750" transform="translate(187.5 243.305)">
+            <g filter="url(#Rectangle_409-3)" transform="translate(-93.44 -82.31)">
+                <rect id="Rectangle_409-6" width="60.165" height="18.11" class="cls-2" rx="5.31" transform="translate(93.44 82.31)"/>
+            </g>
+            <circle id="Ellipse_76-3" cx="5.993" cy="5.993" r="5.993" class="cls-3" transform="rotate(-77.083 9.756 5.136)"/>
+            <g id="Group_1748-3" transform="translate(18.523 5.439)">
+                <path id="Path_2874-3" d="M35.925 2.235H1.117A1.118 1.118 0 0 1 0 1.117 1.117 1.117 0 0 1 1.117 0h34.808a1.117 1.117 0 0 1 1.117 1.117 1.117 1.117 0 0 1-1.117 1.118z" class="cls-3"/>
+                <path id="Path_2875-3" d="M17.962 2.235H1.117A1.118 1.118 0 0 1 0 1.117 1.117 1.117 0 0 1 1.117 0h16.845a1.117 1.117 0 0 1 1.118 1.117 1.117 1.117 0 0 1-1.118 1.118z" class="cls-3" transform="translate(0 5.165)"/>
+            </g>
+        </g>
+    </g>
+</svg>
